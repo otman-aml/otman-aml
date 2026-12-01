@@ -76,4 +76,4 @@ Application web de gestion des stagiaires en entreprise.
 
 ## Contact
 
-Pour un PFE, un stage ou un premier poste, le plus simple est de m'écrire : [otman.amal01@gmail.com](mailto:otman.amal01@gmail.com) ou [LinkedIn]linkedin.com/in/otman-amal.
+Pour un PFE, un stage ou un premier poste, le plus simple est de m'écrire : [otman.amal01@gmail.com](mailto:otman.amal01@gmail.com) ou www.linkedin.com/in/otman-amal.
