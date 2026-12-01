@@ -10,7 +10,7 @@
 
 Je cherche un PFE ou un premier poste : Software Engineer, développeur Java / Full-Stack, IA / Data (junior).
 
-📍 Casablanca, Maroc · 📧 [otman.amal01@gmail.com](mailto:otman.amal01@gmail.com) · 💼 linkedin.com/in/otman-amal
+📍 Casablanca, Maroc · 📧 [otman.amal01@gmail.com](mailto:otman.amal01@gmail.com) · 💼 www.linkedin.com/in/otman-amal
 
 <img src="assets/divider.svg" width="100%" alt="">
 
